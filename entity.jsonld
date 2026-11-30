@@ -1,0 +1,27 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://gbrsgroup.com/#organization",
+  "name": "GBRS Group",
+  "legalName": "GBRS Group LLC",
+  "url": "https://gbrsgroup.com/",
+  "description": "Founded by Special Mission Unit Veterans with over 34 years of special operations experience, GBRS Group is a Veteran-Owned Tier 1 organization delivering experience-based solutions.",
+  "disambiguatingDescription": "Veteran-owned tactical training and equipment company based in Virginia Beach, VA; distinct from Green Building Rating Systems or Ground-Based Radar Systems.",
+  "foundingDate": "2019",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Virginia Beach",
+    "addressRegion": "VA",
+    "addressCountry": "US"
+  },
+  "sameAs": [
+    "https://www.wikidata.org/wiki/Q142342162",
+    "https://github.com/GBRSGROUPVB",
+    "https://gbrsgroupgear.com/",
+    "https://www.youtube.com/@GBRSGroup",
+    "https://www.instagram.com/gbrsgroup/",
+    "https://www.facebook.com/gbrsgroupgear/",
+    "https://x.com/GBRS",
+    "https://www.tiktok.com/@gbrs_group"
+  ]
+}
